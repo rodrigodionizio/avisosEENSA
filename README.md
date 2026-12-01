@@ -1,5 +1,9 @@
 # EENSA — Quadro de Avisos Digital
 
+<!-- site-links -->
+> **[Case completo no site](https://rodrigodionizio.com.br/portfolio/avisos-eensa/)** · Autor: [Rodrigo Dionízio](https://rodrigodionizio.com.br) — sites, sistemas, redes e automação para pequenos negócios.
+
+
 Sistema de avisos digitais para a Escola Estadual Nossa Senhora Aparecida (EENSA).
 
 ## 🚀 Tecnologias
